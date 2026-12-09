@@ -1,0 +1,13 @@
+name: Markdown
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: "Markdown: Lint"
+    uses: ./.github/workflows/markdown-lint.yaml
